@@ -1,7 +1,7 @@
 import '../styles/App.css'
 
 
-function App() {
+function NavigationBar() {
 
   return (
     <>
@@ -14,4 +14,4 @@ function App() {
   )
 }
 
-export default App
+export default NavigationBar
