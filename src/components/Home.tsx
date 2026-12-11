@@ -9,7 +9,7 @@ function Home() {
                 <div className = "home-text">
                     
                     <h1 className = "name">
-                        Jonathan P. <br />Arteta
+                        Jonathan P. Arteta
                     </h1>
 
                     <h2 className = "position-title">

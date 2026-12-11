@@ -49,7 +49,6 @@
     text-decoration: none;
     font-size: 0.95rem;
     cursor: pointer;
-    transition: opacity 0.2s, transform 1.1s;
 }
 
 .btn:hover {
@@ -70,4 +69,66 @@
     background-color: #ebe9e7;
     color: #222222;
     border: 1.5px solid #222222;
+}
+
+.btn-outline:hover {
+    transform: scale(1.1);
+}
+
+.hamburger-btn {
+  display: none;
+  background: none;
+  border: 1.5px solid #222222;
+  border-radius: 6px;
+  font-size: 1.4rem;
+  padding: 4px 10px;
+  cursor: pointer;
+  color: #222222;
+}
+
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #cccccc;
+  text-align: center;
+}
+
+.mobile-nav-item {
+  text-decoration: none;
+  color: #222222;
+  font-size: 1.05rem;
+  padding: 6px 0;
+}
+
+.mobile-nav-item:hover,
+.mobile-nav-item.active {
+  color: #b81d43;
+  font-weight: bold;
+}
+
+.mobile-btn {
+  align-self: center;
+  margin-top: 4px;
+}
+
+@media (max-width: 850px) {
+  .navbar {
+    padding: 16px 20px;
+  }
+
+  .navbar-links,
+  .desktop-btn {
+    display: none;
+  }
+
+  .hamburger-btn {
+    display: block;
+  }
+
+  .mobile-menu {
+    display: flex;
+  }
 }

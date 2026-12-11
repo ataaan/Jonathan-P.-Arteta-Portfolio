@@ -51,14 +51,41 @@
 }
 
 .home-profile {
-    max-width: 440px;
+    max-width: 500px;
     width: 100%;
     height: auto;
     display: block;
 }
 
 @media (max-width: 850px) {
-    .nav-links {
+    .navbar-links {
         display: none;
     }
+
+    .home-section {
+        padding: 40px 20px;
+    }
+
+    .home-container {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 24px;
+    }
+
+    .name {
+        font-size: 2.5rem;
+    }
+
+    .home-buttons {
+        justify-content: center;
+    }
+
+    .image {
+        justify-content: center;
+    }
+
+    .home-profile {
+        max-width: 280px;
+    }
+    
 }
