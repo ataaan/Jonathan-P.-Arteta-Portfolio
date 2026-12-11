@@ -1,0 +1,64 @@
+.home-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 40px 0;
+}
+
+.home-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.home-text {
+    flex: 1;
+    max-width: 560px;
+}
+
+.name {
+    color: #b81d43;
+    font-size: 3.4rem;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+}
+
+.position-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 18px;
+    color: #222222;
+}
+
+.description {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    color: #333333;
+    margin-bottom: 36px;
+}
+
+.home-buttons {
+    display: flex;
+    gap: 18px;
+}
+
+.image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.home-profile {
+    max-width: 440px;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+@media (max-width: 850px) {
+    .nav-links {
+        display: none;
+    }
+}

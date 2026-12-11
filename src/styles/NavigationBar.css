@@ -1,0 +1,73 @@
+.navbar{
+    background-color: #ebe9e7;
+    border-bottom: 1.5px solid #222222;
+    padding: 16px 40px;
+}
+
+.navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-name {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #222222;
+    text-decoration: none;
+}
+
+.navbar-name:hover {
+    transition: transform 1.1s;
+    transform: scale(1.1);
+
+}
+
+.navbar-links {
+    display: flex;
+    gap: 32px;
+}
+
+.navbar-item {
+    text-decoration: none;
+    color:#222222;
+    font-size: 1rem;
+    transition: color 0.2s;
+}
+
+.navbar-item:hover{
+    color: #b81d43;
+    transform: scale(1.1);
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 1.1s;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.btn-primary {
+    background-color: #b81d43;
+    color: #ffffff;
+    border: 1.5px solid #b81d43;
+}
+
+.btn-primary:hover {
+    transform: scale(1.1);
+}
+
+.btn-outline {
+    background-color: #ebe9e7;
+    color: #222222;
+    border: 1.5px solid #222222;
+}

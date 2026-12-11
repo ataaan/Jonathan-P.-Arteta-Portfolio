@@ -1,5 +1,6 @@
 import React from 'react'
 import { NavLink } from 'react-router-dom';
+import "../styles/Home.css"
 
 function Home() {
     return (
@@ -23,7 +24,7 @@ function Home() {
 
                     <div className = "home-buttons">
                         <NavLink to="/project" className="btn btn-primary">View my Projects</NavLink>
-                        <NavLink to="/contact" className="btn btn-primary">Contact me!</NavLink>
+                        <NavLink to="/contact" className="btn btn-outline">Contact me!</NavLink>
 
                     </div>
                 </div>

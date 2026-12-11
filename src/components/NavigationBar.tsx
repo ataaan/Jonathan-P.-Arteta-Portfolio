@@ -1,6 +1,5 @@
 import '../styles/NavigationBar.css'
 import { NavLink } from 'react-router-dom'
-import { Link } from 'react-router-dom'
 
 function NavigationBar() {
 
@@ -17,11 +16,11 @@ function NavigationBar() {
         <NavLink to="/" className="navbar-name">Jonathan P. Arteta</NavLink>
 
         <div className="navbar-links">
-          <NavLink to="/">Home</NavLink>
-          <NavLink to="/about">About</NavLink>
-          <NavLink to="/skill">Skill</NavLink>
-          <NavLink to="/project">Project</NavLink>
-          <NavLink to="/contact">Contact</NavLink>
+          <NavLink to="/" className="navbar-item">Home</NavLink>
+          <NavLink to="/about" className="navbar-item">About</NavLink>
+          <NavLink to="/skill" className="navbar-item">Skill</NavLink>
+          <NavLink to="/project" className="navbar-item">Project</NavLink>
+          <NavLink to="/contact" className="navbar-item">Contact</NavLink>
         </div>
 
         <NavLink to="/contact" className="btn btn-primary">Get in Touch</NavLink>
