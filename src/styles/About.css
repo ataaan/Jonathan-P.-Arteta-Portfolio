@@ -1,0 +1,58 @@
+.about-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 40px 0;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    color: #222222;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;    
+}
+
+.about-image {
+    position: relative;
+    flex: 1;
+    max-width: 400px;
+    display: flex;
+    justify-content: center;
+}
+
+.about-profile {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.about-badge {
+    position: absolute;
+    top: 48%;
+    right: -35px;
+    background-color: #ebe9e7;
+    border: 1.5px solid #222222;
+    border-radius: 6px;
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.badge-dot {
+    width: 10px;
+    height: 10px;
+    background-color: #b81d43;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.badge-text {
+    font-weight: bold;
+    font-size: 0.95rem;
+    color: #222222;
+    white-space: nowrap;
+}
+
