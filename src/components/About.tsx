@@ -17,16 +17,12 @@ function About() {
                     </div>
                 </div>
 
-                <div className = "about-text">
-                    <p className = "title">
-                        About
-                    </p>
+                <div className = "about-content">
+                    <span className = "about-title">About</span>
 
-                    <h1 className = "little-about-me">
-                        A Little About Me
-                    </h1>
+                    <h1 className = "little-about-me">A Little About Me</h1>
 
-                    <p className = "about-description">
+                    <p className = "about-bio">
                         I'm a Associate in Computer Technology graduate passionate about UI/UX design
                         and front-end development. I enjoy designing intuitive interfaces and building 
                         responsive websites that combine creativity, functionality, and a great user 
@@ -34,9 +30,9 @@ function About() {
                         design and code.
                     </p>
 
-                    <div className = "about-interest">
-                        <h2 className = "interest-label">Interest</h2>
-                        <ul className = "interest-list">
+                    <div className = "about-interests">
+                        <h2 className = "interests-label">Interest</h2>
+                        <ul className = "interests-list">
                             <li>UI/UX Design</li>
                             <li>Web Development</li>
                             <li>Web Design</li>

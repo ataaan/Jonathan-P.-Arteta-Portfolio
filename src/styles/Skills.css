@@ -1,0 +1,100 @@
+.skills-page {
+  height: calc(100vh - 72px); /* Keeps the area below the navbar scrollable */
+  overflow-y: auto;
+  scroll-behavior: smooth;
+  padding: 40px 40px 80px;
+  font-family: 'Georgia', 'Times New Roman', serif;
+  color: #222222;
+}
+
+.skills-container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.skills-label {
+  color: #b81d43;
+  font-size: 0.9rem;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+.skills-title {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #1f1f1f;
+  margin-bottom: 24px;
+}
+
+.skills-group {
+  margin-bottom: 42px;
+}
+
+.skills-category-title {
+  color: #b81d43;
+  font-size: 1rem;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+/* 3-column card grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.skill-card {
+  background-color: #f1f0ee;
+  border-radius: 18px;
+  padding: 22px 24px 28px;
+  min-height: 155px;
+}
+
+.skill-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.skill-badge {
+  background-color: #262322;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: bold;
+  padding: 5px 16px;
+  border-radius: 6px;
+}
+
+.skill-icon {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.skill-description {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #222222;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .skills-page {
+    padding: 28px 20px 60px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
