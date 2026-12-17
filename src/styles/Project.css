@@ -1,0 +1,255 @@
+.projects-page {
+  padding: 40px 40px 80px;
+  font-family: 'Georgia', 'Times New Roman', serif;
+  color: #222222;
+}
+
+.projects-container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.projects-label {
+  color: #b81d43;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.projects-title {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #1f1f1f;
+  margin-bottom: 28px;
+}
+
+/* Cards Row */
+.projects-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+.project-card {
+  width: 340px;
+  background-color: #f1f0ee;
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+}
+
+.project-card-title {
+  text-align: center;
+  font-size: 1.05rem;
+  font-weight: bold;
+  padding: 18px 16px;
+  color: #222222;
+}
+
+.project-card-image {
+  width: 100%;
+  height: 185px;
+  object-fit: cover;
+  display: block;
+}
+
+.empty-preview {
+  background-color: #ffffff;
+}
+
+.project-card-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.project-subtitle {
+  text-align: center;
+  font-size: 1rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.project-description {
+  font-family: Arial, sans-serif;
+  font-size: 0.85rem;
+  color: #444444;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.project-card-footer {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.view-details-link,
+.github-link {
+  color: #222222;
+  text-decoration: none;
+}
+
+/* Popup Overlay (Second Photo) */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.modal-box {
+  position: relative;
+  background-color: #f1f0ee;
+  border-radius: 22px;
+  max-width: 720px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 20px 24px 26px;
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background-color: #ffffff;
+  color: #222222;
+  border: 1px solid #cccccc;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.modal-big-image {
+  width: 100%;
+  height: 310px;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+  margin-bottom: 18px;
+}
+
+.modal-title {
+  font-size: 1.15rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.modal-description {
+  font-family: Arial, sans-serif;
+  font-size: 0.88rem;
+  color: #333333;
+  margin-bottom: 16px;
+}
+
+/* 10 Thumbnails Strip */
+.thumbnails-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  margin-bottom: 8px;
+}
+
+.thumbnails-title {
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.thumbnails-hint {
+  font-size: 0.72rem;
+  color: #555555;
+}
+
+.thumbnails-row {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  margin-bottom: 16px;
+}
+
+.thumb {
+  width: 96px;
+  height: 58px;
+  object-fit: cover;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  flex-shrink: 0;
+}
+
+.active-thumb {
+  border-color: #b81d43;
+}
+
+/* Key Highlights */
+.highlights-title {
+  font-family: Arial, sans-serif;
+  font-size: 0.85rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.highlights-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+}
+
+.highlight-item {
+  width: 47%;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: #333333;
+}
+
+.highlight-check {
+  color: #b81d43;
+  font-weight: bold;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .projects-page {
+    padding: 28px 20px 60px;
+  }
+
+  .project-card {
+    width: 100%;
+  }
+
+  .modal-big-image {
+    height: 200px;
+  }
+
+  .highlight-item {
+    width: 100%;
+  }
+}
