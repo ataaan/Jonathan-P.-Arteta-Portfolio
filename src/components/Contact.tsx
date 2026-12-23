@@ -22,9 +22,12 @@ function Contact() {
         </p>
 
         <div className="contact-grid">
+          
           {/* Card 1: Direct Email */}
           <div className="contact-card">
-            <div className="contact-icon-box">✉</div>
+            <div className="contact-icon-box">
+              <img src="/assets/envelope.svg" alt ="Email Icon" className="contact-icon"/>
+            </div>
 
             <p className="card-small-label">DIRECT EMAIL</p>
             <a
@@ -50,14 +53,19 @@ function Contact() {
                 title="Copy email"
                 onClick={() => copyValue('jonathanarteta24@gmail.com', 'email')}
               >
-                {copiedText === 'email' ? '✓' : '⧉'}
+                {copiedText === 'email' ? (                  
+                  <img src="/assets/check.svg" alt="Copied" className="copy-icon" /> ) : (
+                  <img src="/assets/copy.svg" alt="Copy" className="copy-icon" />
+                )}
               </button>
             </div>
           </div>
 
-          {/* Card 2: Phone / Viber */}
+          {/* Card 2: Phone */}
           <div className="contact-card">
-            <div className="contact-icon-box">✆</div>
+            <div className="contact-icon-box">
+              <img src="/assets/phone-call.svg" alt ="Email Icon" className="contact-icon"/>
+            </div>
 
             <p className="card-small-label">PHONE / VIBER</p>
             <a href="tel:+639109075069" className="card-main-value">
@@ -77,14 +85,19 @@ function Contact() {
                 title="Copy phone number"
                 onClick={() => copyValue('+639109075069', 'phone')}
               >
-                {copiedText === 'phone' ? '✓' : '⧉'}
+                {copiedText === 'phone' ? (                  
+                  <img src="/assets/check.svg" alt="Copied" className="copy-icon" /> ) : (
+                  <img src="/assets/copy.svg" alt="Copy" className="copy-icon" />
+                )}
               </button>
             </div>
           </div>
 
-          {/* Card 3: Location & Curriculum Vitae */}
+          {/* Card 3: Location and CV*/}
           <div className="contact-card">
-            <div className="contact-icon-box">⌖</div>
+            <div className="contact-icon-box">
+              <img src="/assets/map.svg" alt ="Email Icon" className="contact-icon"/>
+            </div>
 
             <p className="card-small-label">LOCATION</p>
             <p className="card-main-value">Tigaon, Camarines Sur, Philippines</p>
