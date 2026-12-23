@@ -64,7 +64,7 @@ function Contact() {
           {/* Card 2: Phone */}
           <div className="contact-card">
             <div className="contact-icon-box">
-              <img src="/assets/phone-call.svg" alt ="Email Icon" className="contact-icon"/>
+              <img src="/assets/phone-call.svg" alt ="Phone Icon" className="contact-icon"/>
             </div>
 
             <p className="card-small-label">PHONE / VIBER</p>
